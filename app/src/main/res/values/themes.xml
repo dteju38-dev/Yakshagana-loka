@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.YakshaganaLoka" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#C62828</item>
+        <item name="android:navigationBarColor">#121212</item>
+    </style>
+</resources>

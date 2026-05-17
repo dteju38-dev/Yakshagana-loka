@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Yakshagana-Loka</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_artists">Artists</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_radio">Radio</string>
+    <string name="tonight_shows">Tonight\'s Shows</string>
+    <string name="no_shows_tonight">No shows scheduled for tonight.</string>
+    <string name="artist_directory">Artist Directory</string>
+    <string name="search_hint">Search by name or role…</string>
+    <string name="mela_schedule">Mela Schedule</string>
+    <string name="talamaddale_radio">Talamaddale Radio</string>
+    <string name="now_playing">Now Playing</string>
+    <string name="veshas_gallery">Veshas Gallery</string>
+    <string name="performance_map">Performance Map</string>
+    <string name="upcoming_events">Upcoming Events</string>
+    <string name="all_melas">All Melas</string>
+</resources>
